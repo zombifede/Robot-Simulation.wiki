@@ -1,1 +1,1 @@
-Welcome to the Robot-Simulation wiki]
+Welcome to the Robot-Simulation wiki
